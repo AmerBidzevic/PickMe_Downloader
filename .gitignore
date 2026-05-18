@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+*.blockmap
+
+# Local test and generated scratch files
+tmp-download-test/
+assets/rendered-ui.png
+assets/packaged-ui.png
+*.log
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Electron Builder cache/debug files
+builder-debug.yml
+builder-effective-config.yaml
